@@ -1,0 +1,10 @@
+body{
+    background-color: #24353F;
+}
+.container{
+    background-color: #24353F;
+    box-shadow: 5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+a{
+    text-decoration-line: none;
+}

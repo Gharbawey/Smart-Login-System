@@ -1,0 +1,41 @@
+<html lang="en">
+  <head>
+    <title>Login</title>
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container mx-auto text-center my-5 w-75">
+      <div class="group py-5">
+        <h1 class="text-center text-info mb-4">Smart Login System</h1>
+        <input
+          type="text"
+          class="form-control mb-3 w-75 mx-auto"
+          id="signUpName"
+          placeholder="Enter Your Name"
+          autocomplete="off"
+        />
+        <input
+          type="email"
+          class="form-control mb-3 w-75 mx-auto"
+          id="signUpEmail"
+          placeholder="Enter Your Email"
+          autocomplete="off"
+        />
+        <input
+          type="password"
+          class="form-control mb-3 w-75 mx-auto"
+          id="signUpPassword"
+          placeholder="Enter Your Password"
+          autocomplete="off"
+        />
+        <p id="message" class="mb-3 text-center"></p>
+        <button type="button" class="btn btn-outline-info w-75 mb-4" id="signUpBtn">Sign Up</button>
+        <p class="text-white">You have an account? <a href="./SignIn/index.html" class="text-white">SignIn</a></p>
+      </div>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>

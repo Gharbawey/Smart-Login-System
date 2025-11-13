@@ -1,0 +1,25 @@
+body{
+    background-color: #24353F;
+}
+.container{
+    background-color: #24353F;
+    box-shadow: 5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+a{
+    text-decoration-line: none;
+}
+.group{
+    background-color: #24353F;
+}
+.form-control{
+    background-color: #24353F;
+    color: white;
+}
+.form-control::placeholder {
+  color: white;
+}
+.form-control:focus{
+    box-shadow: none;
+    color: white;
+    background-color: #24353F;
+}
